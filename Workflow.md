@@ -16,6 +16,5 @@ In [timesketch][t] you have just need to click on a button, wait and click one m
 ## Library
 This options is relevant if you want to integrate Eccemotus into your own tool. In that case please check [timesketche][t] or eccemotus_web.py or contact me. Important file is eccemotus_lib.py. You want to create a Data generator (`ElasticDataGenerator` or `FileDataGenerator`) and create a graph out of them (`GetGraph`). Then you need to show the graph. For this use lateral-map.js. It is a javascript module written in d3. 
 
-[js]: 
 [t]: https://github.com/google/timesketch
 [p]: https://github.com/log2timeline/plaso
